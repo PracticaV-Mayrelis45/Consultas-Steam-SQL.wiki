@@ -1,0 +1,1 @@
+Este repositorio contiene la base de datos de Steam y el script SQL con las 35 consultas analíticas solicitadas en el Anexo II.
